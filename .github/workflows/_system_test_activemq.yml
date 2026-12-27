@@ -20,7 +20,7 @@ jobs:
 
     services:
       activemq:
-        image: rmohr/activemq:5.14.5-alpine
+        image: rmohr/activemq:5.15.9-alpine
         ports:
           - 61613:61613
 
